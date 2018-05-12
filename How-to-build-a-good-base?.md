@@ -1,3 +1,2 @@
-One of the base's weak part is its doors, even when you use iron doors for it, people usually leave it open and there
 ### Walls
 A good wall should not let enemies to come in quickly and easily. Build 2 or 3 layer walls instead of the classic 1layer. Build the outer layer of stone, the next of wood. People usually don't have an axe with themselves so wood's breaking time is slower, even with a mese pickaxe! However we make the outer layer of stone because wood's easier to destroy with guns while just shotgun can make hole in a stone wall. You could make a third layer of dirt because most people don't carry a shovel.
