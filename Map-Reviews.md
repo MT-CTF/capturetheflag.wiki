@@ -16,4 +16,4 @@ Reviewers: rubenwardy(rw), ANAND(AN), Gael-de-Sailly(gs).
 | Terror in the tropics | ANAND | | |
 | [Temple](https://forum.minetest.net/viewtopic.php?p=321400#p321400) | PETE | | |
 | [Appleton](https://forum.minetest.net/viewtopic.php?p=313294#p313294) | Mike Keen | | |
-| [Desert Spikes](https://forum.minetest.net/viewtopic.php?p=322573#p322573) | WHYjustbecause | Missing flag pos -rw | |
+| [Desert Spikes](https://forum.minetest.net/viewtopic.php?p=322573#p322573) | WHYjustbecause | Missing flag pos and side barriers. Also missing a floor -rw | |
