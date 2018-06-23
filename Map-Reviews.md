@@ -3,7 +3,7 @@ Feel free to add your maps to the end of this table, but please leave the last t
 | Map | Author | Review | Changes Req |
 | --- | :---: | --- | --- |
 | [Monolithic Mountain](https://forum.minetest.net/viewtopic.php?p=315772#p315772) | BrianGaucher | No flag position in conf. Towers aren't appropriate for a flag - there needs to be 3x3(?) of indestructable nodes below the flag, so the trap door would be removed. -rw | wool and xpanes |
-| [Ice Age](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | Needs indestructable base at bottom -rw | |
+| [Ice Age](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | Added -rw | |
 | Fractal | xerox123 | | |
 | [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | | |
 | [Floating islands](https://forum.minetest.net/viewtopic.php?p=319740#p319740) | xerox123 |
