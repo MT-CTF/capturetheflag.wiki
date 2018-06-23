@@ -1,4 +1,6 @@
-Feel free to add your maps to the end of this table, but please leave the last two columns blank and don't edit them (unless your name is rubenwardy, ANAND or Gael-de-Saily, that is). Reviews are signed with initials.
+Feel free to add your maps to the end of this table. Please leave the last two columns blank. Please don't edit any other rows, but you may reply to reviews on your own maps but make sure to sign with your initials.
+
+Reviewers: rubenwardy(rw), ANAND(AN), Gael-de-Saily(gs).
 
 | Map | Author | Review | Changes Req |
 | --- | :---: | --- | --- |
