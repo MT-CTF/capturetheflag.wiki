@@ -13,4 +13,4 @@ Feel free to add your maps to the end of this table, but please leave the last t
 | [Utopia Underwater](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | | |
 | Terror in the tropics | ANAND | | |
 | [Temple](https://forum.minetest.net/viewtopic.php?p=321400#p321400) | PETE | |
-| [Town](https://forum.minetest.net/viewtopic.php?p=313294#p313294) | Mike Keen | |
+| [Appleton](https://forum.minetest.net/viewtopic.php?p=313294#p313294) | Mike Keen | |
