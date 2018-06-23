@@ -1,4 +1,4 @@
-Feel free to add your maps to the end of this table, but please leave the last two columns blank and don't edit them (unless your name is ANAND or Gael-de-Saily that is)
+Feel free to add your maps to the end of this table, but please leave the last two columns blank and don't edit them (unless your name is rubenwardy, ANAND or Gael-de-Saily, that is). Reviews are signed with initials.
 
 | Map | Author | Review | Changes Req |
 | --- | :---: | --- | --- |
@@ -7,7 +7,7 @@ Feel free to add your maps to the end of this table, but please leave the last t
 | Fractal | xerox123 | | |
 | [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | Missing flag pos. The floor is ugly, maybe it's worth grabbing a block from moreblocks for it -rw | wool |
 | [Floating islands](https://forum.minetest.net/viewtopic.php?p=319740#p319740) | xerox123 |
-| [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | | |
+| [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | Barriers aren't placed correctly, and missing flag pos -rw | |
 | Massacre in the Monuments | ANAND | | |
 | Swiss Vacation| ANAND | | |
 | [Utopia Underwater](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | | |
