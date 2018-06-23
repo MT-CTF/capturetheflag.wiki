@@ -7,11 +7,10 @@ Feel free to add your maps to the end of this table, but please leave the last t
 | Fractal | xerox123 | | |
 | [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | | |
 | [Floating islands](https://forum.minetest.net/viewtopic.php?p=319740#p319740) | xerox123 |
-| Floating Jungle| gimp / Sasuke_Uchiha | | |
+| [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp / Sasuke_Uchiha | | |
 | Massacre in the Monuments | ANAND | | |
 | Swiss Vacation| ANAND | | |
 | [Utopia Underwater](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | | |
 | Terror in the tropics | ANAND | | |
 | [Temple](https://forum.minetest.net/viewtopic.php?p=321400#p321400) | PETE | |
-| [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | |
 | [Town](https://forum.minetest.net/viewtopic.php?p=313294#p313294) | Mike Keen | |
