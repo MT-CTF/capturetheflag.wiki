@@ -8,7 +8,7 @@ Reviewers: rubenwardy(rw), ANAND(AN), Gael-de-Sailly(gs).
 | [Ice Age](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | Added -rw | |
 | Fractal | xerox123 | | |
 | [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | Missing flag pos. The floor is ugly, maybe it's worth grabbing a block from moreblocks for it -rw | wool |
-| [Floating islands](https://forum.minetest.net/viewtopic.php?p=319740#p319740) | xerox123 |
+| [Floating islands](https://forum.minetest.net/viewtopic.php?p=319740#p319740) | xerox123 | | Missing dependency: `walls` |
 | [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | Barriers aren't placed correctly, and missing flag pos -rw | |
 | Massacre in the Monuments | ANAND | | |
 | Swiss Vacation| ANAND | | |
