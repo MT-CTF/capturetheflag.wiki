@@ -6,7 +6,7 @@ Reviewers: rubenwardy(rw), ANAND(AN), Gael-de-Sailly(gs).
 | --- | :---: | --- | --- |
 | [Monolithic Mountain](https://forum.minetest.net/viewtopic.php?p=315772#p315772) | BrianGaucher | No flag position in conf. Towers aren't appropriate for a flag - there needs to be 3x3(?) of indestructable nodes below the flag, so the trap door would be removed. -rw | wool and xpanes |
 | [Ice Age](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | Added -rw | |
-| Fractal | xerox123 | | |
+| Fractal | xerox123 | Map size is too big, takes too long to load. Please reduce to less than r=120 -rw | |
 | [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | Missing flag pos. The floor is ugly, maybe it's worth grabbing a block from moreblocks for it -rw | wool |
 | [Floating islands](https://forum.minetest.net/viewtopic.php?p=319740#p319740) | xerox123 | | Missing dependency: `walls` |
 | [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | Barriers aren't placed correctly, and missing flag pos -rw | |
