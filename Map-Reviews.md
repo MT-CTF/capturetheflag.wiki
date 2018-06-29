@@ -1,6 +1,6 @@
 Feel free to add your maps to the end of this table. Please leave the last two columns blank. Please don't edit any other rows, but you may reply to reviews on your own maps but make sure to sign with your initials.
 
-Reviewers: rubenwardy(rw), ANAND(AN), Gael-de-Sailly(gs).
+Reviewers: *rubenwardy*(`rw`), *ANAND*(`AN`), *Gael-de-Sailly*(`gs`).
 
 | Map | Author | Review | Changes Req |
 | --- | :---: | --- | --- |
@@ -14,6 +14,6 @@ Reviewers: rubenwardy(rw), ANAND(AN), Gael-de-Sailly(gs).
 | Swiss Vacation| ANAND | | |
 | [Utopia Underwater](https://forum.minetest.net/viewtopic.php?p=313637#p313637) | ANAND | | |
 | Terror in the tropics | ANAND | | |
-| [Temple](https://forum.minetest.net/viewtopic.php?p=321400#p321400) | PETE | | |
+| [Temple](https://forum.minetest.net/viewtopic.php?p=321400#p321400) | PETE | Map is largely empty. Strange formation (probably unintended) at the middle of an outer barrier -*AN* | |
 | [Appleton](https://forum.minetest.net/viewtopic.php?p=313294#p313294) | Mike Keen | | |
 | [Desert Spikes](https://forum.minetest.net/viewtopic.php?p=322573#p322573) | WHYjustbecause | Missing flag pos and side barriers. Also missing a floor -rw | |
