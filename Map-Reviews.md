@@ -9,7 +9,7 @@ Reviewers: *rubenwardy*(`rw`), *ANAND*(`AN`), *Gael-de-Sailly*(`gs`).
 | [Monolithic Mountain](https://forum.minetest.net/viewtopic.php?p=315772#p315772) | BrianGaucher | No flag position in conf. Towers aren't appropriate for a flag - there needs to be 3x3(?) of indestructable nodes below the flag, so the trap door would be removed. -rw | wool and xpanes |
 | Fractal | xerox123 | Map size is too big, takes too long to load. Please reduce to less than r=120 -rw | |
 | [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | Missing flag pos. The floor is ugly, maybe it's worth grabbing a block from moreblocks for it -rw | wool |
-| [Floating isles](https://cdn.discordapp.com/attachments/448136831385468930/464491515197259776/floating_isles_no_walls.tar.gz) | xerox123 | Removed walls in the latest version --xerox123<br><hr><hr>thanks! -rw|  |
+| [Floating isles](https://cdn.discordapp.com/attachments/448136831385468930/464491515197259776/floating_isles_no_walls.tar.gz) | xerox123 | Removed walls in the latest version --xerox123<hr>thanks! -rw|  |
 | [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | Barriers aren't placed correctly, and missing flag pos -rw | |
 | Massacre in the Monuments | ANAND | | |
 | Swiss Vacation| ANAND | | |
