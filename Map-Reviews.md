@@ -1,6 +1,6 @@
 Feel free to add your maps to the end of this table. Please leave the last two columns blank. Please don't edit any other rows, but you may reply to reviews on your own maps but make sure to sign with your initials.
 
-* **Comments** - Sign each comment with your name or initials like `-rw`. Put `<br><hr><br>` between 2 comments by different people
+* **Comments** - Sign each comment with your name or initials like `-rw`. Put `<hr>` between 2 comments by different people
 
 Reviewers: *rubenwardy*(`rw`), *ANAND*(`AN`), *Gael-de-Sailly*(`gs`).
 
