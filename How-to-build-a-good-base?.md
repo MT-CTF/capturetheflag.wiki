@@ -1,5 +1,5 @@
 ## Walls
-A good wall should not let enemies to come in quickly and easily.
+A good wall should not allow enemies to come in quickly and easily.
 
 ### Layers
 * Build 2 or 3 layer walls instead of the classic 1layer.
