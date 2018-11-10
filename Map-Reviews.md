@@ -7,9 +7,9 @@ Reviewers: *rubenwardy*(`rw`), *ANAND/ClobberXD*(`AN`), *Gael-de-Sailly*(`gs`).
 
 | Map | Author | Comments | CTF Changes |
 | --- | :---: | --- | --- |
-| [Monolithic Mountain](https://forum.minetest.net/viewtopic.php?p=315772#p315772) | BrianGaucher | I added flag positions. they are *not* in the towers. Should I remove glass panes? -bg <hr> [My review](https://forum.minetest.net/viewtopic.php?p=334201#p334201) -AN| wool and xpanes |
+| [Monolithic Mountain](https://forum.minetest.net/viewtopic.php?p=315772#p315772) | BrianGaucher | I added flag positions. they are *not* in the towers. Should I remove glass panes? -bg <hr> [My review](https://forum.minetest.net/viewtopic.php?p=334201#p334201) -AN| ~wool~ and xpanes |
 | Fractal | xerox123 | Map size is too big, takes too long to load. Please reduce to less than r=120 -rw | |
-| [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | Missing flag pos. The floor is ugly, maybe it's worth grabbing a block from moreblocks for it -rw | wool |
+| [Supermarket](https://forum.minetest.net/viewtopic.php?f=12&t=19729#p313294) | xerox123 | Missing flag pos. The floor is ugly, maybe it's worth grabbing a block from moreblocks for it -rw | ~wool~ |
 | [Floating isles](https://cdn.discordapp.com/attachments/448136831385468930/464491515197259776/floating_isles_no_walls.tar.gz) | xerox123 | Removed walls in the latest version --xerox123<hr>thanks! -rw|  |
 | [Floating jungle](https://github.com/mrowlbio/my-ctf-maps) | gimp | Barriers aren't placed correctly, and missing flag pos -rw | |
 | Massacre in the Monuments | ANAND | | |
