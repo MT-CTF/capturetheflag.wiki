@@ -17,3 +17,4 @@ Reviewers: *rubenwardy*(`rw`), *ANAND/ClobberXD*(`AN`), *Gael-de-Sailly*(`gs`).
 | Terror in the tropics | ANAND | | |
 | [Temple](https://forum.minetest.net/viewtopic.php?p=321400#p321400) | PETE | Map is largely empty. Missing flag. More terrain variations along the outer regions of the map would be great. -AN | |
 | [Appleton](https://forum.minetest.net/viewtopic.php?p=313294#p313294) | Mike Keen | Missing flags. Nice Fortnite-style map in an urban setting. Resources are fairly split; there are literally 12 mese blocks piled on each side -AN | |
+| [Floating islands](https://github.com/MT-CTF/maps/pull/3) | Sasuke_Uchiha | ||
